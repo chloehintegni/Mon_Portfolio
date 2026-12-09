@@ -29,6 +29,7 @@ export const SKILL_ICONS = {
   CSS3: SiCss,
   "React-Bootstrap": SiBootstrap,
   "REST API": Webhook,
+  "REST API / Axios": Webhook,
   Axios: SiAxios,
   "Parse-Server": Server,
   "Parse Cloud Code": CloudCog,
@@ -48,7 +49,9 @@ export const SKILL_ICON_COLORS = {
   "React-Bootstrap": "#7952B3",
   Axios: "#5A29E4",
   MySQL: "#4479A1",
-  "Git & GitHub": "#181717",
+  // Logos noir et beige clair : on suit la couleur du texte pour rester
+  // visibles en mode clair comme en mode sombre.
+  "Git & GitHub": "var(--ink)",
   Canva: "#00C4CC",
-  Bun: "#FBF0DF",
+  Bun: "var(--ink)",
 }

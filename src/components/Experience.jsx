@@ -20,7 +20,7 @@ function Experience() {
 
         <Row className="g-4 mb-4 justify-content-center">
           {experience.map((item, i) => (
-            <Col xs={12} md={10} lg={8} key={item.company}>
+            <Col xs={12} md={10} lg={8} key={`${item.company}-${item.period}`}>
               <Reveal delay={i * 100}>
                 <Row className="g-3 align-items-start experience-card">
                   <Col xs="auto">

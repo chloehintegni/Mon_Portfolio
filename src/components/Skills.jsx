@@ -3,10 +3,6 @@ import Reveal from "./Reveal"
 import { SKILL_ICONS, SKILL_ICON_COLORS } from "../data/skillIcons"
 import { useContent } from "../hooks/useContent"
 
-// Fait varier légèrement la durée et le décalage du flottement
-// pour que les cartes ne bougent pas toutes de façon synchronisée.
-const FLOAT_VARIANTS = ["", "float--slow", "float--fast"]
-
 function Skills() {
   const { skills, ui } = useContent()
   return (
@@ -27,18 +23,14 @@ function Skills() {
             as="div"
           >
             <h3 className="skills__category">{category}</h3>
-            <Row className="g-3">
-              {items.map((item, i) => {
+            <Row className="g-3 justify-content-center">
+              {items.map((item) => {
                 const Icon = SKILL_ICONS[item]
                 const iconColor = SKILL_ICON_COLORS[item]
-                const floatVariant = FLOAT_VARIANTS[i % FLOAT_VARIANTS.length]
 
                 return (
                   <Col xs={6} sm={4} md={3} lg={2} key={item}>
-                    <div
-                      className={`skill-card float ${floatVariant}`}
-                      style={{ animationDelay: `${i * 0.4}s` }}
-                    >
+                    <div className="skill-card">
                       {Icon && (
                         <Icon
                           className="skill-card__icon"

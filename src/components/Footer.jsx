@@ -3,13 +3,7 @@ import { Mail, Phone, MapPin } from "lucide-react"
 import { GithubIcon, LinkedinIcon, WhatsappIcon } from "./icons/BrandIcons"
 import { useContent } from "../hooks/useContent"
 
-const NAV_LINKS = [
-  { id: "hero", label: "Home" },
-  { id: "about", label: "About" },
-  { id: "skills", label: "Skills" },
-  { id: "projects", label: "Projects" },
-  { id: "contact", label: "Contact" },
-]
+const NAV_LINKS = ["hero", "about", "skills", "projects", "experience", "contact"]
 
 function Footer() {
   const { profile, ui } = useContent()
@@ -60,10 +54,10 @@ function Footer() {
           <Col xs={12} md={4}>
             <h3 className="footer__heading">{ui.footer.navHeading}</h3>
             <ul className="footer__list">
-              {NAV_LINKS.map((link) => (
-                <li key={link.id}>
-                  <a href={`#${link.id}`} onClick={(e) => scrollTo(e, link.id)}>
-                    {link.label}
+              {NAV_LINKS.map((id) => (
+                <li key={id}>
+                  <a href={`#${id}`} onClick={(e) => scrollTo(e, id)}>
+                    {ui.nav[id]}
                   </a>
                 </li>
               ))}

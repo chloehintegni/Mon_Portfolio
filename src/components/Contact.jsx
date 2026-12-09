@@ -120,6 +120,37 @@ function Contact() {
               )}
             </Form>
           </Reveal>
+
+          <Reveal as={Col} xs={12} md={9} delay={200} className="text-center">
+            <p className="contact__or">{ui.contact.orReach}</p>
+            <div className="contact__links">
+              <a href={`mailto:${profile.email}`} className="contact__link">
+                <Mail size={18} />
+                {profile.email}
+              </a>
+              <a href={`tel:${profile.phone.replace(/\s/g, "")}`} className="contact__link">
+                <Phone size={18} />
+                {profile.phone}
+              </a>
+              <a
+                href={`https://wa.me/${profile.whatsapp.replace(/[\s+]/g, "")}`}
+                target="_blank"
+                rel="noreferrer"
+                className="contact__link"
+              >
+                <WhatsappIcon size={18} />
+                {ui.contact.whatsapp}
+              </a>
+              <a href={profile.linkedin} target="_blank" rel="noreferrer" className="contact__link">
+                <LinkedinIcon size={18} />
+                LinkedIn
+              </a>
+              <a href={profile.github} target="_blank" rel="noreferrer" className="contact__link">
+                <GithubIcon size={18} />
+                GitHub
+              </a>
+            </div>
+          </Reveal>
         </Row>
       </Container>
     </section>

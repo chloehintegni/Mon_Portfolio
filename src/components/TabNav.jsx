@@ -15,7 +15,7 @@ const TABS = [
 ]
 
 function TabNav() {
-  const { ui } = useContent()
+  const { profile, ui } = useContent()
   const [active, setActive] = useState("hero")
   const [expanded, setExpanded] = useState(false)
 
@@ -63,7 +63,7 @@ function TabNav() {
     >
       <Container className="d-flex align-items-center justify-content-between">
         <Navbar.Brand href="#hero" onClick={(e) => handleClick(e, "hero")} className="me-0">
-          Chloé Hintégni
+          {profile.name}
         </Navbar.Brand>
 
         <div className="navbar__mobile-actions d-flex d-md-none align-items-center gap-2">

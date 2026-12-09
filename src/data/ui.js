@@ -5,6 +5,7 @@ export const UI = {
   fr: {
     hero: {
       greeting: "Bonjour, je suis",
+      available: "Ouverte aux opportunités",
       ctaProjects: "Voir mes projets",
       ctaContact: "Me contacter",
       ctaCV: "Télécharger mon CV",
@@ -22,6 +23,7 @@ export const UI = {
       title: "Ce que j'ai construit",
       demo: "Voir la démo",
       code: "Voir le code sur GitHub",
+      others: "Autres projets",
     },
     experience: {
       eyebrow: "// Parcours",
@@ -42,7 +44,8 @@ export const UI = {
       sending: "Envoi en cours…",
       success: "Message envoyé ! Je te réponds au plus vite.",
       error:
-        "Un souci est survenu. Vérifie ta configuration EmailJS, ou contacte-moi directement par email.",
+        "Le message n'a pas pu être envoyé. Réessaie dans un instant, ou écris-moi directement par email.",
+      orReach: "Ou retrouve-moi ici :",
       whatsapp: "WhatsApp",
     },
     footer: {
@@ -65,6 +68,7 @@ export const UI = {
   en: {
     hero: {
       greeting: "Hi, I'm",
+      available: "Open to opportunities",
       ctaProjects: "View my projects",
       ctaContact: "Contact me",
       ctaCV: "Download my CV",
@@ -82,6 +86,7 @@ export const UI = {
       title: "What I've built",
       demo: "View demo",
       code: "View code on GitHub",
+      others: "Other projects",
     },
     experience: {
       eyebrow: "// Background",
@@ -101,7 +106,8 @@ export const UI = {
       send: "Send message",
       sending: "Sending…",
       success: "Message sent! I'll get back to you soon.",
-      error: "Something went wrong. Check your EmailJS configuration, or email me directly.",
+      error: "Your message couldn't be sent. Please try again in a moment, or email me directly.",
+      orReach: "Or find me here:",
       whatsapp: "WhatsApp",
     },
     footer: {

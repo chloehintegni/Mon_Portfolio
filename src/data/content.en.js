@@ -25,6 +25,7 @@ export const skills = {
 export const projects = [
   {
     id: "righttime",
+    featured: true,
     name: "RightTime",
     role: "Frontend contribution — RightCom",
     stack: ["React", "TypeScript", "React-Bootstrap", "Parse Cloud Code", "i18next"],
@@ -34,6 +35,7 @@ export const projects = [
   },
   {
     id: "paie",
+    featured: true,
     name: "Benin/Togo Payroll Simulator",
     role: "Personal project",
     stack: ["React", "Node.js"],

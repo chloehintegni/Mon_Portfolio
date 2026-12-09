@@ -87,16 +87,25 @@ function Hero() {
     <section id="hero" className="hero">
       <Container className="d-flex flex-column align-items-center">
         <Reveal>
-          <Row className="justify-content-center align-items-center hero__top">
-            <Col xs="auto">
-              <img src={photo} alt={profile.name} className="hero__photo float" />
+          <Row className="justify-content-center align-items-center hero__top g-4 g-md-5">
+            <Col xs={12} md="auto" className="text-center">
+              <img src={photo} alt={profile.name} className="hero__photo" />
             </Col>
-            <Col className="hero__intro">
+            <Col xs={12} md className="hero__intro text-center text-md-start">
+              <span className="hero__badge">
+                <span className="hero__badge-dot" aria-hidden="true" />
+                {ui.hero.available}
+              </span>
               <h1 className="hero__title">
                 {ui.hero.greeting} <span className="hero__accent">Chloé</span>.
               </h1>
+              <p className="hero__role">
+                {profile.title}
+                <span className="hero__role-sep" aria-hidden="true">·</span>
+                <span className="hero__role-location">{profile.location}</span>
+              </p>
               <p className="hero__tagline">{profile.tagline}</p>
-              <div className="hero__actions">
+              <div className="hero__actions justify-content-center justify-content-md-start">
                 <a href="#projects" className="btn btn--primary">
                   {ui.hero.ctaProjects}
                 </a>
@@ -119,7 +128,7 @@ function Hero() {
                   <span className="hero__editor-dot" style={{ background: "#ff5f57" }} />
                   <span className="hero__editor-dot" style={{ background: "#febc2e" }} />
                   <span className="hero__editor-dot" style={{ background: "#28c840" }} />
-                  <span className="hero__editor-filename">Home</span>
+                  <span className="hero__editor-filename">chloe.js</span>
                 </div>
                 <div className="hero__code">
                   {renderedLines.map((line, i) => (

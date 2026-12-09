@@ -3,12 +3,16 @@
   --bg-top: #FFFFFF;
   --bg-bottom: #DCEBFC;
   --bg-panel: #FFFFFF;
-  --bg-panel-alt: #EFF5FC;
   --ink: #0B1F3A;
   --ink-dim: #5B7091;
   --gold: #2563EB;
   --gold-soft: #60A5FA;
   --teal: #1E40AF;
+  /* Fond des boutons pleins : reste assez foncé pour du texte blanc,
+     dans les deux thèmes (--gold, lui, s'éclaircit en mode sombre). */
+  --accent-strong: #2563EB;
+  /* Teinte des ombres, en "r, g, b" pour rgba(var(--shadow-rgb), a) */
+  --shadow-rgb: 11, 31, 58;
   --border-subtle: rgba(11, 31, 58, 0.1);
 
   /* Le bloc "éditeur de code" du hero reste sombre pour le contraste */
@@ -60,7 +64,7 @@ a:hover {
 }
 
 ::selection {
-  background: var(--gold);
+  background: var(--accent-strong);
   color: #FFFFFF;
 }
 
