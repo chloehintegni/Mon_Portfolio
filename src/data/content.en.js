@@ -3,11 +3,11 @@
 
 export const profile = {
   name: "Chloé Hintegni",
-  title: "Front-end React Developer",
+  title: "Full-stack React\u00A0/\u00A0Node.js Developer",
   location: "Porto-Novo, Benin",
   tagline:
     "I build clean, high-performing React interfaces, with a real eye for the details that make the difference.",
-  bio: "Front-end developer, I pay close attention to how a problem is framed before solving it: identifying the real cause rather than patching a symptom. Holder of a Professional Degree in Software Architecture (ESGIS Benin), I recently completed my apprenticeship at RightCom, where I contributed to the frontend of a SaaS product used in production. I'm currently interning at Afreak, an accounting firm, where I build full-stack accounting applications, working daily with AI coding assistants. I'm now looking for an opportunity to keep growing alongside an experienced team, on projects with real impact.",
+  bio: "Full-stack developer, I pay close attention to how a problem is framed before solving it: identifying the real cause rather than patching a symptom. Holder of a Professional Degree in Software Architecture (ESGIS Benin), I recently completed my apprenticeship at RightCom, where I contributed to the frontend of a SaaS product used in production. I'm currently interning at Afreak, an accounting firm, where I build full-stack accounting applications, working daily with AI coding assistants. I'm now looking for an opportunity to keep growing alongside an experienced team, on projects with real impact.",
   email: "hintegnijeannemarie@gmail.com",
   phone: "+229 01 54 91 96 45",
   whatsapp: "+229 01 40 54 26 21",

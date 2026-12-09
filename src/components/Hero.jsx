@@ -120,7 +120,7 @@ function Hero() {
           </Row>
         </Reveal>
 
-        <Reveal delay={150}>
+        <Reveal delay={150} className="hero__editor-wrap">
           <Row>
             <Col xs={12} className="mt-5 hero__editor-col">
               <div className="hero__editor float float--slow">

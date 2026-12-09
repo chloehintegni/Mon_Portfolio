@@ -297,6 +297,12 @@ main {
   width: 100%;
 }
 
+/* Sans plafond, l'éditeur s'élargit à la longueur de la plus longue ligne
+   et déborde de l'écran sur mobile ; le code défile alors horizontalement. */
+.hero__editor-wrap {
+  max-width: 100%;
+}
+
 .hero__editor {
   background: var(--editor-bg);
   border-radius: 10px;
