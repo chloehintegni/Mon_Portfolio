@@ -6,7 +6,7 @@ export const profile = {
   title: "Développeuse Full-stack React\u00A0/\u00A0Node.js",
   location: "Porto-Novo, Bénin",
   tagline:
-    "Je construis des interfaces React propres et performantes, avec un vrai goût pour les détails qui font la différence.",
+    "Je construis des applications web complètes, du backend\u00A0Node.js à l'interface\u00A0React, avec un vrai goût pour les détails qui font la différence.",
   bio:  "Développeuse full-stack, je porte une attention particulière à la manière dont un problème se pose avant de le résoudre : identifier la cause réelle plutôt que de corriger un symptôme. Titulaire d'une Licence en Architecture Logicielle (ESGIS Bénin), j'ai récemment terminé mon apprentissage chez RightCom, où j'ai contribué au frontend d'un produit SaaS utilisé en production. Je suis actuellement en stage chez Afreak, un cabinet d'expertise comptable, où je développe en full-stack des applications de comptabilité en m'appuyant au quotidien sur des assistants de code IA. Je recherche aujourd'hui une opportunité pour continuer à monter en compétence au contact d'une équipe expérimentée, sur des projets à réel impact.",
   email: "hintegnijeannemarie@gmail.com",
   phone: "+229 01 54 91 96 45",
