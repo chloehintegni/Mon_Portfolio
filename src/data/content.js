@@ -17,8 +17,9 @@ export const profile = {
 
 export const skills = {
   "Front-end": ["React", "JavaScript", "TypeScript", "HTML5", "CSS3", "React-Bootstrap"],
-  "Back-end & API": ["REST API / Axios", "Parse-Server"],
+  "Back-end & API": ["Node.js", "REST API / Axios", "Parse-Server"],
   "Bases de données": ["SQL Server", "MySQL"],
+  "IA pour le développement": ["Claude Code", "Codex", "OpenCode"],
   "Outils": ["Git & GitHub", "Canva", "Bun"],
 }
 
@@ -73,6 +74,14 @@ export const projects = [
 ]
 
 export const experience = [
+  {
+    company: "Afreak",
+    role: "Stagiaire développeuse Full-stack",
+    period: "Depuis sept. 2026",
+    details:
+      "Stage en cours dans un cabinet d'expertise comptable : je développe, côté frontend comme backend, les applications internes de l'entreprise, toutes centrées sur la comptabilité. J'y travaille au quotidien avec des assistants de code IA, ce qui me permet de livrer mes tâches environ trois fois plus vite, et j'ai appris à intégrer l'IA à chaque étape du développement.",
+    stack: ["React", "TypeScript", "Node.js", "Claude Code", "Codex", "OpenCode"],
+  },
   {
     company: "RightCom Bénin",
     role: "Stagiaire développeuse Front-end",

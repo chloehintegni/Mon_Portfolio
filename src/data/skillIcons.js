@@ -18,8 +18,12 @@ import {
   SiMysql,
   SiGithub,
   SiBun,
+  SiNodedotjs,
+  SiClaude,
+  SiOpencode,
 } from "react-icons/si"
-import { Database, Server, Palette, Webhook, CloudCog } from "lucide-react"
+// Pas de logo OpenAI dans Simple Icons → icône générique pour Codex
+import { Database, Server, Palette, Webhook, CloudCog, SquareTerminal } from "lucide-react"
 
 export const SKILL_ICONS = {
   React: SiReact,
@@ -38,6 +42,10 @@ export const SKILL_ICONS = {
   "Git & GitHub": SiGithub,
   Canva: Palette,
   Bun: SiBun,
+  "Node.js": SiNodedotjs,
+  "Claude Code": SiClaude,
+  Codex: SquareTerminal,
+  OpenCode: SiOpencode,
 }
 
 export const SKILL_ICON_COLORS = {
@@ -54,4 +62,7 @@ export const SKILL_ICON_COLORS = {
   "Git & GitHub": "var(--ink)",
   Canva: "#00C4CC",
   Bun: "var(--ink)",
+  "Node.js": "#5FA04E",
+  "Claude Code": "#D97757",
+  OpenCode: "var(--ink)",
 }
