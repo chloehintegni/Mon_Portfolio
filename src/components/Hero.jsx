@@ -79,7 +79,9 @@ function sliceSegments(segments, count) {
 }
 
 function Hero() {
-  const { profile, ui } = useContent()
+  const { profile, ui, lang } = useContent()
+  // CV généré par `bun run cv` dans les deux langues
+  const cvFile = lang === "en" ? "CV_Chloe_Hintegni_EN.pdf" : "CV_Chloe_Hintegni.pdf"
   const codeLines = useMemo(() => CODE_LINES(profile), [profile])
   const { renderedLines, isDone } = useTypewriter(codeLines)
 
@@ -112,7 +114,7 @@ function Hero() {
                 <a href="#contact" className="btn btn--ghost">
                   {ui.hero.ctaContact}
                 </a>
-                <a href="/files/CV_Chloe_Hintegni.pdf" download className="btn btn--ghost">
+                <a href={`/files/${cvFile}`} download className="btn btn--ghost">
                   {ui.hero.ctaCV}
                 </a>
               </div>

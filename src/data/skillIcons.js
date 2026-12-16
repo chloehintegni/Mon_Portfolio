@@ -21,6 +21,15 @@ import {
   SiNodedotjs,
   SiClaude,
   SiOpencode,
+  SiNextdotjs,
+  SiTailwindcss,
+  SiExpo,
+  SiExpress,
+  SiFastapi,
+  SiLaravel,
+  SiPostgresql,
+  SiSupabase,
+  SiDocker,
 } from "react-icons/si"
 // Pas de logo OpenAI dans Simple Icons → icône générique pour Codex
 import { Database, Server, Palette, Webhook, CloudCog, SquareTerminal } from "lucide-react"
@@ -46,6 +55,15 @@ export const SKILL_ICONS = {
   "Claude Code": SiClaude,
   Codex: SquareTerminal,
   OpenCode: SiOpencode,
+  "Next.js": SiNextdotjs,
+  "Tailwind CSS": SiTailwindcss,
+  "React Native (Expo)": SiExpo,
+  Express: SiExpress,
+  "Python / FastAPI": SiFastapi,
+  Laravel: SiLaravel,
+  PostgreSQL: SiPostgresql,
+  Supabase: SiSupabase,
+  Docker: SiDocker,
 }
 
 export const SKILL_ICON_COLORS = {
@@ -65,4 +83,14 @@ export const SKILL_ICON_COLORS = {
   "Node.js": "#5FA04E",
   "Claude Code": "#D97757",
   OpenCode: "var(--ink)",
+  // Logos noirs (Next.js, Expo, Express) : couleur du texte pour les deux thèmes
+  "Next.js": "var(--ink)",
+  "React Native (Expo)": "var(--ink)",
+  Express: "var(--ink)",
+  "Tailwind CSS": "#06B6D4",
+  "Python / FastAPI": "#009688",
+  Laravel: "#FF2D20",
+  PostgreSQL: "#4169E1",
+  Supabase: "#3ECF8E",
+  Docker: "#2496ED",
 }
