@@ -1,5 +1,7 @@
 # Portfolio — Chloé Hintegni
 
+**Site en ligne : [mon-portfolio-hcg2.vercel.app](https://mon-portfolio-hcg2.vercel.app)**
+
 Portfolio de Chloé Hintegni, développeuse full-stack React / Node.js basée à Porto-Novo (Bénin) : présentation, compétences, projets, parcours et formulaire de contact.
 
 Le site est en **français et en anglais**, avec un **mode clair et un mode sombre**. Le CV téléchargeable est généré à partir des mêmes données que le site, ce qui le garde à jour avec le portfolio.
@@ -24,7 +26,7 @@ bun run dev             # http://localhost:5173
 
 ### Variables d'environnement
 
-Le formulaire de contact a besoin de trois clés EmailJS, à mettre dans `.env` en local. `.env` n'est pas versionné. En production, il faut les déclarer chez l'hébergeur.
+Le formulaire de contact a besoin de trois clés EmailJS, à mettre dans `.env` en local. `.env` n'est pas versionné. En production, le site est hébergé sur [Vercel](https://vercel.com) : les trois variables sont déclarées dans **Settings → Environment Variables** (type *Config*). Comme Vite les intègre au moment de la compilation, il faut redéployer après les avoir modifiées.
 
 | Variable | Où la trouver sur EmailJS |
 | --- | --- |
