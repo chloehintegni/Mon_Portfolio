@@ -856,12 +856,64 @@ main {
   margin: 0.75rem 0 0;
 }
 
-.contact-form__status--success {
-  color: var(--teal);
-}
-
 .contact-form__status--error {
   color: #B23A3A;
+}
+
+/* ---------- Modal de confirmation ---------- */
+.contact-modal {
+  max-width: 400px;
+}
+
+.contact-modal .modal-content {
+  background: var(--bg-panel);
+  color: var(--ink);
+  border: 1px solid var(--border-subtle);
+  border-radius: 18px;
+  box-shadow: 0 24px 60px -20px rgba(var(--shadow-rgb), 0.45);
+}
+
+.contact-modal__body {
+  padding: 2.25rem 2rem 2rem;
+  text-align: center;
+}
+
+.contact-modal__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  color: #16A34A;
+  background: rgba(22, 163, 74, 0.12);
+  animation: contact-modal-pop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.contact-modal__title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.contact-modal__text {
+  color: var(--ink-dim);
+  margin-bottom: 1.5rem;
+}
+
+.contact-modal__btn {
+  min-width: 140px;
+}
+
+@keyframes contact-modal-pop {
+  from { transform: scale(0.4); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-modal__icon { animation: none; }
 }
 
 /* ---------- Footer ---------- */

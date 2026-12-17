@@ -1,7 +1,7 @@
 import { useState } from "react"
-import { Container, Row, Col, Form, FloatingLabel, Button, Spinner } from "react-bootstrap"
+import { Container, Row, Col, Form, FloatingLabel, Button, Spinner, Modal } from "react-bootstrap"
 import emailjs from "@emailjs/browser"
-import { Mail, Phone } from "lucide-react"
+import { Mail, Phone, CheckCircle2 } from "lucide-react"
 import { GithubIcon, LinkedinIcon, WhatsappIcon } from "./icons/BrandIcons"
 import Reveal from "./Reveal"
 import { useContent } from "../hooks/useContent"
@@ -108,11 +108,6 @@ function Contact() {
                 )}
               </Button>
 
-              {status === "success" && (
-                <p className="contact-form__status contact-form__status--success">
-                  {ui.contact.success}
-                </p>
-              )}
               {status === "error" && (
                 <p className="contact-form__status contact-form__status--error">
                   {ui.contact.error}
@@ -153,6 +148,27 @@ function Contact() {
           </Reveal>
         </Row>
       </Container>
+
+      <Modal
+        show={status === "success"}
+        onHide={() => setStatus(null)}
+        centered
+        dialogClassName="contact-modal"
+        aria-labelledby="contact-modal-title"
+      >
+        <Modal.Body className="contact-modal__body">
+          <span className="contact-modal__icon" aria-hidden="true">
+            <CheckCircle2 size={44} strokeWidth={1.75} />
+          </span>
+          <h3 id="contact-modal-title" className="contact-modal__title">
+            {ui.contact.successTitle}
+          </h3>
+          <p className="contact-modal__text">{ui.contact.success}</p>
+          <Button className="contact-form__submit-btn contact-modal__btn" onClick={() => setStatus(null)}>
+            {ui.contact.close}
+          </Button>
+        </Modal.Body>
+      </Modal>
     </section>
   )
 }
