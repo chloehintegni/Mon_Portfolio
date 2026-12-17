@@ -1034,6 +1034,13 @@ main {
   .hero__code {
     padding: 1rem;
   }
+  /* Sur petit écran, une ligne trop longue passe à la ligne au lieu d'être
+     coupée ; le retrait négatif aligne la suite sous la valeur. */
+  .hero__line {
+    white-space: pre-wrap;
+    padding-left: 4ch;
+    text-indent: -4ch;
+  }
   .hero__editor-bar {
     padding: 0.55rem 0.75rem;
   }
